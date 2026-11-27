@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restauracja Pasadena – kuchnia włosko-polska na Żoliborzu, Warszawa</title>
+  <meta name="description" content="Restauracja Pasadena przy ul. Zajączka 9B na Żoliborzu, blisko Dworca Gdańskiego. Kuchnia włosko-polska: makarony, pizza, owoce morza, kaczka, sandacz. Przyjęcia okolicznościowe w dwóch salach.">
+  <meta name="theme-color" content="#F7F3EC">
+  <!-- TODO: wpisać docelowy adres domeny w canonical i og:url -->
+  <link rel="canonical" href="https://restauracjapasadena.pl/">
+
+  <meta property="og:type" content="restaurant">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="Restauracja Pasadena">
+  <meta property="og:title" content="Restauracja Pasadena – Żoliborz, Warszawa">
+  <meta property="og:description" content="Kuchnia włosko-polska przy Dworcu Gdańskim. Makarony, pizza, owoce morza, kaczka, sandacz. Przyjęcia w dwóch salach.">
+  <meta property="og:url" content="https://restauracjapasadena.pl/">
+  <!-- TODO: og:image musi być pełnym adresem URL po wrzuceniu strony na serwer -->
+  <meta property="og:image" content="img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dania z karty Pasadeny na drewnianym stole: pizza, sałatka, zupa krem, deser i kaczka">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Restauracja Pasadena",
+    "url": "https://restauracjapasadena.pl/",
+    "image": "https://restauracjapasadena.pl/img/og-image.jpg",
+    "telephone": "+48 530 770 007",
+    "servesCuisine": ["Włoska", "Polska"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ul. Gen. Józefa Zajączka 9B",
+      "postalCode": "01-518",
+      "addressLocality": "Warszawa",
+      "addressRegion": "mazowieckie",
+      "addressCountry": "PL"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 52.2605212, "longitude": 20.9913099 },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Restauracja+Pasadena+Zajaczka+9B+Warszawa",
+    "acceptsReservations": true,
+    "sameAs": [
+      "https://www.facebook.com/PasadenaZoliborz",
+      "https://www.instagram.com/pasadena_zoliborz/"
+    ]
+  }
+  </script>
+  <!-- TODO: dodać do JSON-LD "openingHoursSpecification", gdy godziny zamknięcia będą potwierdzone.
+       Źródła podają różne godziny (stan 26.11.2026):
+       - Google Maps: pon. zamknięte, wt–sob 12:00–22:00, nd 12:00–20:00
+       - restauracjapasadena.pl (stopka podstrony przyjęć): pon. czasowo zamknięte, wt–sob 12:00–23:00, nd 12:00–21:00
+       - restauracjapasadena.pl (strona główna): pon–czw 12:00–22:00, pt–sob 12:00–23:00, nd 12:00–20:00
+       TODO: telefon +48 530 770 007 pochodzi z Google Maps, Facebooka i restauracjapasadena.pl – potwierdzić z lokalem. -->
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <!-- listek z kropkami – środek ozdobnych przerywników -->
+    <symbol id="leaf-mark" viewBox="0 0 60 24">
+      <path d="M30 4 C 24 10, 24 14, 30 20 C 36 14, 36 10, 30 4 Z M30 6 V18 M4 12 H22 M38 12 H56" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="16" cy="12" r="2" fill="currentColor"/><circle cx="44" cy="12" r="2" fill="currentColor"/>
+    </symbol>
+  </svg>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Restauracja Pasadena – strona główna">
+        <img class="brand-logo" src="img/logo-pasadena.svg" width="200" height="76" alt="">
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" type="button">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu nawigacji</span>
+      </button>
+      <nav id="nav" class="nav" aria-label="Główna nawigacja">
+        <ul>
+          <li><a href="#o-nas">O nas</a></li>
+          <li><a href="#przyjecia">Przyjęcia</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+        <a class="btn btn-small btn-primary nav-cta" href="#rezerwacja">Rezerwuj</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1 id="hero-title" class="hero-logo">
+            <!-- logo lokalu z restauracjapasadena.pl (patrz img/ZRODLA.md), wyświetlane na biało -->
+            <img src="img/logo-pasadena.svg" width="200" height="76" alt="Pasadena">
+          </h1>
+          <p class="hero-tagline">Kuchnia włosko-polska na Żoliborzu</p>
+          <div class="ornament ornament-hero" aria-hidden="true"><span class="ornament-line"></span><svg viewBox="0 0 60 24"><use href="#leaf-mark"/></svg><span class="ornament-line"></span></div>
+          <div class="hero-actions">
+            <a class="btn btn-hero" href="#rezerwacja">Zarezerwuj stolik</a>
+          </div>
+          <p class="hero-meta">ul. Gen. Józefa Zajączka 9B · przy Dworcu Gdańskim · wt–nd od 12:00</p>
+        </div>
+        <figure class="hero-media">
+          <img src="img/hero-dania.jpg" width="1448" height="1086"
+               alt="Widok z góry na drewniany stół z daniami Pasadeny: pizza z szynką i rukolą, sałatka z dynią i fetą, zupa krem z dyni, deser z lodami i pieczona kaczka"
+               fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. O NAS + PRZYJĘCIA (jedna sekcja: najpierw O nas, pod spodem sale i zapytanie o przyjęcie) -->
+    <section class="section about" id="o-nas" aria-labelledby="about-title">
+      <!-- znak wodny i złota ramka z narożnikami na wszystkich rogach -->
+      <span class="watermark watermark-top" aria-hidden="true">Pasadena</span>
+      <span class="watermark watermark-mid" aria-hidden="true">Żoliborz</span>
+      <span class="frame" aria-hidden="true"></span>
+      <span class="corner corner-tl" aria-hidden="true"></span>
+      <span class="corner corner-tr" aria-hidden="true"></span>
+      <span class="corner corner-bl" aria-hidden="true"></span>
+      <span class="corner corner-br" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="about-grid">
+        <div class="about-text">
+          <p class="eyebrow">O nas</p>
+          <h2 id="about-title">Włoska karta, polski stół</h2>
+          <span class="gold-rule" aria-hidden="true"></span>
+          <!-- Treść oparta na opisie z restauracjapasadena.pl (sekcje „Nasza filozofia”, „Produkty”, „Wina”, „Wydarzenia”, stan 27.11.2026).
+               TODO: rok założenia i imię szefa kuchni – brak na stronie lokalu. -->
+          <p>Pasadena to rodzinna restauracja z wieloletnią tradycją, w sercu Żoliborza, kilka minut od Dworca Gdańskiego. Nazwę zawdzięcza Kalifornii – to stamtąd właściciele przywieźli miłość do rodzinnego gotowania.</p>
+          <p>Gotujemy według domowych receptur, po śródziemnomorsku i po polsku. Obok makaronów, pizzy, świeżych ryb i owoców morza znajdziesz kaczkę, sandacza, tatara i klasycznego schabowego.</p>
+        </div>
+        <figure class="about-media">
+          <img src="img/zupa-warzywna.jpg" width="512" height="640" loading="lazy"
+               alt="Talerz zupy warzywnej z cukinią, papryką i fasolką, posypanej natką, na drewnianym blacie">
+        </figure>
+        </div>
+
+        <div class="ornament" aria-hidden="true">
+          <span class="ornament-line"></span>
+          <svg viewBox="0 0 60 24"><use href="#leaf-mark"/></svg>
+          <span class="ornament-line"></span>
+        </div>
+
+        <div class="events" id="przyjecia">
+        <header class="section-head events-head">
+          <p class="eyebrow">Przyjęcia</p>
+          <h3 id="events-title" class="events-title">Dwie sale na rodzinne i firmowe okazje</h3>
+          <span class="gold-rule" aria-hidden="true"></span>
+          <p class="section-lead">Sala Restauracyjna i Sala Kameralna mieszczą razem około 180–200 osób. Pakiety przyjęć od ok. 150 zł za osobę.</p>
+          <!-- TODO: potwierdzić z lokalem pojemność sal (ok. 180–200 osób) i cenę pakietów (od ok. 150 zł) -->
+        </header>
+
+        <div class="rooms">
+          <article class="room">
+            <!-- TODO: potwierdzić z lokalem, w której sali zrobiono to zdjęcie -->
+            <figure class="room-media">
+              <img src="img/przyjecie-stol.jpg" width="1600" height="1600" loading="lazy"
+                   alt="Nakryty stół okolicznościowy w Pasadenie: kieliszki do wina, niebieskie serwetki przewiązane sznurkiem, gipsówka i deska serów">
+            </figure>
+            <div class="room-body">
+              <h3>Sala Restauracyjna</h3>
+            </div>
+          </article>
+          <article class="room">
+            <!-- Zdjęcie z Instagrama @pasadena_zoliborz (post z 27.05.2026), patrz img/ZRODLA.md.
+                 TODO: potwierdzić z lokalem, że to Sala Kameralna (na zdjęciu nie ma podpisu sali). -->
+            <figure class="room-media">
+              <img src="img/instagram/ig-2026-05-27.jpg" width="480" height="640" loading="lazy"
+                   alt="Sala z tapetą w ptaki i kwiaty, długi stół nakryty białymi obrusami na przyjęcie, kwiaty zwisające z sufitu">
+            </figure>
+            <div class="room-body">
+              <h3>Sala Kameralna</h3>
+            </div>
+          </article>
+        </div>
+
+        <div class="inquiry" id="zapytanie">
+          <div class="inquiry-intro">
+            <p class="eyebrow">Rezerwacja przyjęcia</p>
+            <h3>Zapytaj o przyjęcie</h3>
+            <p>Napisz, co planujesz — odezwiemy się z propozycją menu i wolnymi terminami.</p>
+            <p class="inquiry-call">Wolisz porozmawiać?<br><a class="phone" href="tel:+48530770007">530 770 007</a></p>
+          </div>
+          <div class="inquiry-form">
+            <!-- TODO: podłączyć formularz do serwera lub usługi (np. Formspree). Na razie skrypt otwiera
+                 program pocztowy z gotową wiadomością na adres restauracjapasadena@gmail.com
+                 (adres z Facebooka i restauracjapasadena.pl – potwierdzić). -->
+            <form id="event-form" novalidate data-mailto="restauracjapasadena@gmail.com">
+              <div class="field-row field-row-3">
+                <div class="field">
+                    <label for="f-okazja">Okazja</label>
+                    <select id="f-okazja" name="okazja" required>
+                    <option value="">Wybierz…</option>
+                    <option>Chrzciny</option>
+                    <option>Komunia</option>
+                    <option>Urodziny / imieniny</option>
+                    <option>Wesele / rocznica</option>
+                    <option>Spotkanie firmowe</option>
+                    <option>Stypa</option>
+                    <option>Inna</option>
+                    </select>
+                    </div>
+                <div class="field">
+                    <label for="f-data">Data</label>
+                    <input id="f-data" name="data" type="date" required>
+                    </div>
+                <div class="field">
+                    <label for="f-goscie">Liczba gości</label>
+                    <input id="f-goscie" name="goscie" type="number" min="1" max="250" inputmode="numeric" required>
+                    </div>
+              </div>
+              <div class="field-row field-row-3">
+                <div class="field">
+                    <label for="f-imie">Imię i nazwisko</label>
+                    <input id="f-imie" name="imie" type="text" autocomplete="name" required>
+                    </div>
+                <div class="field">
+                    <label for="f-tel">Telefon</label>
+                    <input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel">
+                    </div>
+                <div class="field">
+                    <label for="f-email">E-mail</label>
+                    <input id="f-email" name="email" type="email" autocomplete="email">
+                    </div>
+              </div>
+              <p class="hint" id="contact-hint">Podaj telefon lub e-mail.</p>
+              <div class="field">
+                    <label for="f-uwagi">Uwagi <span class="optional">(opcjonalnie)</span></label>
+                    <textarea id="f-uwagi" name="uwagi" rows="3"></textarea>
+                    </div>
+              <!-- TODO: dodać zgodę RODO i link do polityki prywatności -->
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">Wyślij zapytanie</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MENU -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <svg class="deco deco-menu-tl" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+      <svg class="deco deco-menu-br" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Menu</p>
+          <h2 id="menu-title">Co dziś na stole</h2>
+        </header>
+
+        <!-- Karta i menu dziecięce przepisane z https://restauracjapasadena.pl/menu/ (stan 26.11.2026).
+             TODO: potwierdzić z lokalem, że karta i ceny są aktualne. Poprawiono oczywiste literówki ze źródła
+             (Sałataka→Sałatka, Cesar→Cezar, siołowe→ziołowe, stakehouse→steakhouse, tartuffo→tartufo, seppią→sepią, sałąty→sałaty). -->
+        <!-- TODO: karta lunchowa – brak danych od lokalu (strona www nie wspomina o lunchu); po otrzymaniu dodać kartę i przycisk, poprawić licznik stron -->
+        <div class="menu-book" data-menu-book>
+          <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+            <!-- gałązka oliwna (własny rysunek) – ozdoba w rogach kart menu -->
+            <symbol id="sprig" viewBox="0 0 200 200">
+              <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 190 C 60 150, 110 110, 190 12"/>
+                <path d="M58 152 C 40 140, 30 120, 32 100 C 50 110, 60 130, 58 152 Z"/>
+                <path d="M62 148 C 80 150, 100 146, 112 132 C 92 126, 74 134, 62 148 Z"/>
+                <path d="M96 118 C 80 104, 74 84, 80 64 C 96 78, 102 98, 96 118 Z"/>
+                <path d="M102 112 C 122 114, 140 106, 150 90 C 130 86, 112 96, 102 112 Z"/>
+                <path d="M132 76 C 120 62, 118 44, 126 28 C 138 42, 140 60, 132 76 Z"/>
+                <path d="M138 70 C 156 70, 170 60, 176 46 C 158 44, 144 54, 138 70 Z"/>
+                <ellipse cx="84" cy="150" rx="7" ry="9" transform="rotate(-30 84 150)"/>
+                <ellipse cx="118" cy="104" rx="6" ry="8" transform="rotate(-30 118 104)"/>
+                <path d="M30 172 C 20 160, 18 146, 22 134 C 32 146, 34 160, 30 172 Z"/>
+              </g>
+            </symbol>
+          </svg>
+          <div class="menu-tabs" role="group" aria-label="Rodzaje menu">
+            <button type="button" data-goto="karta" aria-pressed="true">Karta</button>
+            <button type="button" data-goto="szef" aria-pressed="false">Propozycje szefa</button>
+            <button type="button" data-goto="wina" aria-pressed="false">Wina</button>
+            <button type="button" data-goto="dzieci" aria-pressed="false">Menu dziecięce</button>
+          </div>
+          <div class="menu-stage">
+            <button class="menu-arrow menu-prev" type="button" aria-label="Poprzednia strona menu">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <div class="menu-viewport" aria-live="polite">
+              <div class="menu-track">
+              <article class="menu-card" data-tab="karta" role="group" aria-roledescription="strona" aria-label="Karta: Na początek (strona 1 z 7)">
+                <svg class="sprig sprig-tr" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <svg class="sprig sprig-bl" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <div class="menu-card-frame">
+                  <header class="menu-card-head">
+                    <p class="menu-card-kicker">Karta</p>
+                    <h3 class="menu-card-title">Na początek</h3>
+                  </header>
+                  <div class="menu-card-cols is-multi">
+                    <div class="menu-group">
+                      <h4>Przystawki</h4>
+                      <ul class="menu-list">
+                        <li><span class="dish">Focaccia</span><span class="price">24</span><span class="desc">oliwa extra vergine / sól morska / rozmaryn</span></li>
+                        <li><span class="dish">Focaccia orkiszowa z dipami</span><span class="price">35</span><span class="desc">tapenada z czarnych oliwek / hummus orzechowy / misto mediterraneo</span></li>
+                        <li><span class="dish">Frytki z batata <span class="tag">wege</span></span><span class="price">29</span><span class="desc">majonez wasabi / Grana Padano / szczypiorek</span></li>
+                        <li><span class="dish">Tatar wołowy</span><span class="price">54</span><span class="desc">grzyby / żółtko / szczypiorek / lubczyk</span></li>
+                        <li><span class="dish">Krewetki w białym winie</span><span class="price">65</span><span class="desc">emulsja winno-maślana / czosnek / pepperoncino / ciabatta</span></li>
+                      </ul>
+                    </div>
+                    <div class="menu-group">
+                      <h4>Zupy i sałatki</h4>
+                      <ul class="menu-list">
+                        <li><span class="dish">Marsylska zupa rybna</span><span class="price">55</span><span class="desc">łosoś / sandacz / owoce morza / natka / warzywa julienne / grzanka z sosem mayo</span></li>
+                        <li><span class="dish">Domowy rosół z makaronem</span><span class="price">29</span><span class="desc">natka / marchewka</span></li>
+                        <li><span class="dish">Krem z pieczonych pomidorów</span><span class="price">29</span><span class="desc">pesto bazyliowe / śmietanka / crostini</span></li>
+                        <li><span class="dish">Sałatka Mista</span><span class="price">29</span><span class="desc">mieszane sałaty / pomidorki cherry / zielony ogórek / vinegrette</span></li>
+                        <li><span class="dish">Sałatka Cezar z piersią kurczaka</span><span class="price">49</span><span class="desc">sos Cezar / Grana Padano / sałata rzymska / grzanki / pomidory cherry</span></li>
+                        <li><span class="dish">Sałatka z kaczką</span><span class="price">52</span><span class="desc">mieszane sałaty / pierś kaczki / czarny sezam / owoce / vinegrette balsamiczny</span></li>
+                        <li><span class="dish">Sałatka z wątróbką flambirowaną w wiśniówce</span><span class="price">45</span><span class="desc">szpinak / sezonowe owoce / prażone migdały / dressing malinowy</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <p class="menu-card-sign">Pasadena<span>ceny w zł</span></p>
+                </div>
+              </article>
+              <article class="menu-card" data-tab="karta" role="group" aria-roledescription="strona" aria-label="Karta: Dania główne i desery (strona 2 z 7)">
+                <svg class="sprig sprig-tr" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <svg class="sprig sprig-bl" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <div class="menu-card-frame">
+                  <header class="menu-card-head">
+                    <p class="menu-card-kicker">Karta</p>
+                    <h3 class="menu-card-title">Dania główne<br>i desery</h3>
+                  </header>
+                  <div class="menu-card-cols is-multi">
+                    <div class="menu-group">
+                      <h4>Dania główne</h4>
+                      <ul class="menu-list">
+                        <li><span class="dish">Patelnia owoców morza</span><span class="price">85</span><span class="desc">krewetki / mule / vongole / kalmary / sandacz / dorsz / czosnek / pepperoncino / whiskey / sos marinara / natka</span></li>
+                        <li><span class="dish">Kurczak Supreme</span><span class="price">66</span><span class="desc">puree pietruszkowe / warzywa z patelni / szpinak</span></li>
+                        <li><span class="dish">Stek z polędwicy wołowej</span><span class="price">135</span><span class="desc">polędwica wołowa / ziemniaki z patelni / warzywa sezonowe / sos pieprzowy</span></li>
+                        <li><span class="dish">Sandacz</span><span class="price">79</span><span class="desc">ziołowe pieczone ziemniaki / warzywa sezonowe / sos kaparowy z palonego masła</span></li>
+                        <li><span class="dish">Pierś kaczki Marsala</span><span class="price">79</span><span class="desc">domowe kopytka parmezanowe / winny sos Marsala / mus z jagody kamczackiej / warzywa sezonowe</span></li>
+                        <li><span class="dish">Kotlet schabowy</span><span class="price">59</span><span class="desc">puree ziemniaczane / zasmażana kapusta</span></li>
+                        <li><span class="dish">Burger Pasadena</span><span class="price">58</span><span class="desc">wołowina / domowa bułka / bekon / sałata / pomidor / sos ranczerski / frytki steakhouse</span></li>
+                        <li><span class="dish">Stek z kalafiora</span><span class="price">52</span><span class="desc">pieczony kalafior / awokado / owoce / rukola / sos sriracha mayo</span></li>
+                      </ul>
+                    </div>
+                    <div class="menu-group">
+                      <h4>Desery</h4>
+                      <ul class="menu-list">
+                        <li><span class="dish">Beza z mango i marakują</span><span class="price">29</span><span class="desc">mascarpone / śmietana / owoce sezonowe</span></li>
+                        <li><span class="dish">Panna cotta</span><span class="price">24</span><span class="desc">śmietanka / mus malinowy</span></li>
+                        <li><span class="dish">Sernik baskijski</span><span class="price">29</span><span class="desc">słony karmel / prażone pistacje / owoce</span></li>
+                        <li><span class="dish">Calzone z Nutellą</span><span class="price">29</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <p class="menu-card-sign">Pasadena<span>ceny w zł</span></p>
+                </div>
+              </article>
+              <article class="menu-card" data-tab="karta" role="group" aria-roledescription="strona" aria-label="Karta: Makarony (strona 3 z 7)">
+                <svg class="sprig sprig-tr" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <svg class="sprig sprig-bl" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <div class="menu-card-frame">
+                  <header class="menu-card-head">
+                    <p class="menu-card-kicker">Karta</p>
+                    <h3 class="menu-card-title">Makarony</h3>
+                  </header>
+                  <div class="menu-card-cols">
+                    <div class="menu-group">
+                      <ul class="menu-list is-split">
+                        <li><span class="dish">Tagliatelle frutti di mare</span><span class="price">69</span><span class="desc">makaron z sepią / owoce morza / sos marinara / czosnek / natka</span></li>
+                        <li><span class="dish">Bucatini gamberi</span><span class="price">68</span><span class="desc">krewetki / czosnek / cherry / pepperoncino / Grana Padano / natka</span></li>
+                        <li><span class="dish">Gnocchi al tartufo</span><span class="price">58</span><span class="desc">gnocchi faszerowane kozim serem / oliwa truflowa / pomidorki cherry / pecorino / rukola</span></li>
+                        <li><span class="dish">Con pollo</span><span class="price">55</span><span class="desc">domowe tagliatelle szpinakowe / sos śmietanowy / kurczak / suszone pomidory / pieczarki</span></li>
+                        <li><span class="dish">Salsiccia</span><span class="price">52</span><span class="desc">domowe tagliatelle / sos śmietanowy / pikantna włoska kiełbaska / cukinia / pomidorki cherry / Grana Padano</span></li>
+                        <li><span class="dish">Gnocchi Pomodoro</span><span class="price">46</span><span class="desc">kluski ziemniaczane / sos pomodoro / chilli / czosnek / parmezan</span></li>
+                        <li><span class="dish">Ravioli szpinakowe na masełku szałwiowym</span><span class="price">52</span><span class="desc">szpinak / ricotta / Grana Padano / szałwia / palone masło</span></li>
+                        <li><span class="dish">Lasagne</span><span class="price">49</span><span class="desc">wołowina / pomidory / włoszczyzna / ricotta / mozzarella / Grana Padano / orkiszowy beszamel</span></li>
+                        <li><span class="dish">Risotto z chorizo i krewetkami</span><span class="price">62</span><span class="desc">mascarpone / białe wino / pepperoncino / cherry / rukola / natka</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <p class="menu-card-sign">Pasadena<span>ceny w zł</span></p>
+                </div>
+              </article>
+              <article class="menu-card" data-tab="karta" role="group" aria-roledescription="strona" aria-label="Karta: Pizza (strona 4 z 7)">
+                <svg class="sprig sprig-tr" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <svg class="sprig sprig-bl" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <div class="menu-card-frame">
+                  <header class="menu-card-head">
+                    <p class="menu-card-kicker">Karta</p>
+                    <h3 class="menu-card-title">Pizza</h3>
+                  </header>
+                  <div class="menu-card-cols">
+                    <div class="menu-group">
+                      <ul class="menu-list is-split">
+                        <li><span class="dish">Parmigiana <span class="tag">nowość</span></span><span class="price">42</span><span class="desc">sos z pomidorów pelati / mozzarella / grillowany bakłażan / oliwa czosnkowa / rukola</span></li>
+                        <li><span class="dish">Margherita</span><span class="price">35</span><span class="desc">sos z pomidorów pelati / mozzarella</span></li>
+                        <li><span class="dish">Hawaii</span><span class="price">42</span><span class="desc">sos z pomidorów pelati / mozzarella / szynka / ananas</span></li>
+                        <li><span class="dish">Prosciutto cotto e funghi</span><span class="price">42</span><span class="desc">sos z pomidorów pelati / mozzarella / szynka / pieczarki</span></li>
+                        <li><span class="dish">Insalata <span class="tag">nowość</span></span><span class="price">46</span><span class="desc">mozzarella / pomidor malinowy / szpinak baby / czarne oliwki / mieszane sałaty / oliwa rozmarynowa / truskawki</span></li>
+                        <li><span class="dish">Pepperoni</span><span class="price">46</span><span class="desc">sos z pomidorów pelati / mozzarella / pikantne salami</span></li>
+                        <li><span class="dish">Diavola</span><span class="price">49</span><span class="desc">sos z pomidorów pelati / mozzarella / pikantne salami / papryka / czarne oliwki / jalapeño</span></li>
+                        <li><span class="dish">Caprino e fichi</span><span class="price">49</span><span class="desc">sos z pomidorów pelati / mozzarella / ser kozi / figa / szpinak / czosnek</span></li>
+                        <li><span class="dish">Bianca</span><span class="price">52</span><span class="desc">mozzarella / gruszka / gorgonzola / orzechy włoskie / miód / rukola</span></li>
+                        <li><span class="dish">Serrano</span><span class="price">52</span><span class="desc">sos z pomidorów pelati / mozzarella / jamón serrano / pomidorki cherry / rukola / Grana Padano</span></li>
+                        <li><span class="dish">Iberica</span><span class="price">52</span><span class="desc">sos z pomidorów pelati / rukola / chorizo / czarne oliwki / czerwona cebula</span></li>
+                        <li><span class="dish">Quattro formaggi</span><span class="price">52</span><span class="desc">sos z pomidorów pelati / mozzarella / camembert / Grana Padano / gorgonzola</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <p class="menu-card-sign">Pasadena<span>ceny w zł</span></p>
+                </div>
+              </article>
+              <article class="menu-card menu-card-text" data-tab="szef" role="group" aria-roledescription="strona" aria-label="Propozycje szefa: Co tydzień coś nowego (strona 5 z 7)">
+                <svg class="sprig sprig-tr" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <svg class="sprig sprig-bl" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <div class="menu-card-frame">
+                  <header class="menu-card-head">
+                    <p class="menu-card-kicker">Propozycje szefa</p>
+                    <h3 class="menu-card-title">Co tydzień coś nowego</h3>
+                  </header>
+                  <!-- Na podstawie sekcji „Wydarzenia” z restauracjapasadena.pl. TODO: jeśli lokal publikuje bieżące propozycje, wpisać je tu jako .menu-list -->
+                  <div class="menu-card-prose">
+                    <p>Poza stałą kartą co tydzień przygotowujemy autorskie propozycje szefa kuchni, oparte na produktach sezonowych.</p>
+                    <p>Organizujemy też wydarzenia kulinarne – śledź nasz Instagram, żeby nic Cię nie ominęło.</p>
+                    <p class="menu-card-cta">O propozycje tego tygodnia zapytaj obsługę.</p>
+                  </div>
+                  <p class="menu-card-sign">Pasadena<span>Żoliborz</span></p>
+                </div>
+              </article>
+              <article class="menu-card menu-card-text" data-tab="wina" role="group" aria-roledescription="strona" aria-label="Wina: Karta win (strona 6 z 7)">
+                <svg class="sprig sprig-tr" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <svg class="sprig sprig-bl" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <div class="menu-card-frame">
+                  <header class="menu-card-head">
+                    <p class="menu-card-kicker">Wina</p>
+                    <h3 class="menu-card-title">Karta win</h3>
+                  </header>
+                  <!-- Na podstawie sekcji „Wina” z restauracjapasadena.pl. TODO: lista win z cenami – brak na stronie lokalu -->
+                  <div class="menu-card-prose">
+                    <p>Naszą kartę win współtworzą sommelierzy, którzy dobierają wina do dań z naszej kuchni.</p>
+                    <p>Znajdziesz w niej butelki z najlepszych winnic Europy i Nowego Świata – staramy się, żeby każda była wyjątkowa.</p>
+                    <p class="menu-card-cta">Kartę win poda Ci obsługa przy stoliku.</p>
+                  </div>
+                  <p class="menu-card-sign">Pasadena<span>Żoliborz</span></p>
+                </div>
+              </article>
+              <article class="menu-card" data-tab="dzieci" role="group" aria-roledescription="strona" aria-label="Menu dziecięce: Dla dzieci (strona 7 z 7)">
+                <svg class="sprig sprig-tr" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <svg class="sprig sprig-bl" aria-hidden="true" focusable="false"><use href="#sprig"/></svg>
+                <div class="menu-card-frame">
+                  <header class="menu-card-head">
+                    <p class="menu-card-kicker">Menu dziecięce</p>
+                    <h3 class="menu-card-title">Dla dzieci</h3>
+                  </header>
+                  <div class="menu-card-cols">
+                    <div class="menu-group">
+                      <ul class="menu-list">
+                        <li><span class="dish">Gnocchi pomodoro</span><span class="price">18</span></li>
+                        <li><span class="dish">Mini pizza</span><span class="price">20</span><span class="desc">Margherita / Capricciosa / Hawajska</span></li>
+                        <li><span class="dish">Panierowane kotleciki z kurczaka</span><span class="price">24</span><span class="desc">frytki / mizeria</span></li>
+                        <li><span class="dish">Trenette bolognese</span><span class="price">22</span><span class="desc">domowy makaron / sos pomidorowo-mięsny</span></li>
+                        <li><span class="dish">Gnocchi z masełkiem</span><span class="price">18</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                  <p class="menu-card-sign">Pasadena<span>ceny w zł</span></p>
+                </div>
+              </article>
+              </div>
+            </div>
+            <button class="menu-arrow menu-next" type="button" aria-label="Następna strona menu">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+            <p class="menu-pager"><span data-page>1</span> / 7</p>
+          </div>
+        </div>
+        <!-- TODO: informacje o alergenach od lokalu -->
+      </div>
+    </section>
+
+    <!-- 4a. INSTAGRAM (inspiracja: sekcja Instagrama na polnapul.pl) -->
+    <!-- Zdjęcia z publicznego profilu @pasadena_zoliborz (8 najnowszych postów ze zdjęciem, stan 27.11.2026), pliki w img/instagram/.
+         TODO: siatka jest statyczna – przy nowych postach podmienić pliki albo podpiąć widget z aktualnym feedem
+         (np. Behold, Elfsight, Smash Balloon – wymaga tokenu właściciela konta). -->
+    <section class="section insta" id="instagram" aria-labelledby="insta-title">
+      <!-- ten sam zestaw detali co w O nas: faktura, złota ramka, narożniki, znak wodny -->
+      <span class="watermark watermark-insta" aria-hidden="true">Instagram</span>
+      <span class="frame" aria-hidden="true"></span>
+      <span class="corner corner-tl" aria-hidden="true"></span>
+      <span class="corner corner-tr" aria-hidden="true"></span>
+      <span class="corner corner-bl" aria-hidden="true"></span>
+      <span class="corner corner-br" aria-hidden="true"></span>
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="ig-icon" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          <circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/>
+        </symbol>
+      </svg>
+      <div class="wrap">
+        <header class="insta-head">
+          <a class="insta-badge" href="https://www.instagram.com/pasadena_zoliborz/" target="_blank" rel="noopener" aria-label="Instagram Pasadeny">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ig-icon"/></svg>
+          </a>
+          <h2 id="insta-title" class="insta-handle"><a href="https://www.instagram.com/pasadena_zoliborz/" target="_blank" rel="noopener">pasadena_zoliborz</a></h2>
+          <span class="gold-rule gold-rule-center" aria-hidden="true"></span>
+          <p class="insta-sub">Zajrzyj na nasz Instagram</p>
+        </header>
+        <ul class="insta-grid">
+          <li><a class="ig-tile" href="https://www.instagram.com/pasadena_zoliborz/p/DfKIfyHCALd/" target="_blank" rel="noopener">
+            <img src="img/instagram/ig-2026-10-31.jpg" width="480" height="640" loading="lazy" alt="Pieczone udko kaczki z kopytkami, żurawiną, oliwą ziołową i pęczkiem ziół">
+            <span class="ig-hover" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ig-icon"/></svg></span>
+          </a></li>
+          <li><a class="ig-tile" href="https://www.instagram.com/pasadena_zoliborz/p/Dey3apHiJ_P/" target="_blank" rel="noopener">
+            <img src="img/instagram/ig-2026-10-22.jpg" width="480" height="640" loading="lazy" alt="Dwa grillowane wrapy z frytkami w ciemnej misce na drewnianym stole">
+            <span class="ig-hover" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ig-icon"/></svg></span>
+          </a></li>
+          <li><a class="ig-tile" href="https://www.instagram.com/pasadena_zoliborz/p/Ddg1niWCLNX/" target="_blank" rel="noopener">
+            <img src="img/instagram/ig-2026-09-20.jpg" width="478" height="640" loading="lazy" alt="Krem z dyni z kiełkami obok jesiennej karty menu Pasadeny, dyni i cynamonu">
+            <span class="ig-hover" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ig-icon"/></svg></span>
+          </a></li>
+          <li><a class="ig-tile" href="https://www.instagram.com/pasadena_zoliborz/p/DZIHWjkjau4/" target="_blank" rel="noopener">
+            <img src="img/instagram/ig-2026-06-03.jpg" width="480" height="640" loading="lazy" alt="Stół z daniami z góry: dwie pizze, makaron, sałatka z burratą, chłodnik i deser">
+            <span class="ig-hover" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ig-icon"/></svg></span>
+          </a></li>
+          <li><a class="ig-tile" href="https://www.instagram.com/pasadena_zoliborz/p/DY18oUODSrJ/" target="_blank" rel="noopener">
+            <img src="img/instagram/ig-2026-05-27.jpg" width="480" height="640" loading="lazy" alt="Sala Pasadeny z długim, białym stołem nakrytym na przyjęcie i kwiatami pod sufitem">
+            <span class="ig-hover" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ig-icon"/></svg></span>
+          </a></li>
+          <li><a class="ig-tile" href="https://www.instagram.com/pasadena_zoliborz/p/DYzjZPvoq3h/" target="_blank" rel="noopener">
+            <img src="img/instagram/ig-2026-05-26.jpg" width="640" height="479" loading="lazy" alt="Zielone szparagi z jajkiem w koszulce, sosem holenderskim i chrupiącą szynką">
+            <span class="ig-hover" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ig-icon"/></svg></span>
+          </a></li>
+          <li><a class="ig-tile" href="https://www.instagram.com/pasadena_zoliborz/p/DRCzH0SiHv5/" target="_blank" rel="noopener">
+            <img src="img/instagram/ig-2025-11-14.jpg" width="541" height="640" loading="lazy" alt="Kawałek karmelizowanej tarty z gałką lodów, jeżynami i winogronem">
+            <span class="ig-hover" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ig-icon"/></svg></span>
+          </a></li>
+          <li><a class="ig-tile" href="https://www.instagram.com/pasadena_zoliborz/p/DQ6lMGwCEeH/" target="_blank" rel="noopener">
+            <img src="img/instagram/ig-2025-11-11.jpg" width="480" height="640" loading="lazy" alt="Zupa z natką w turkusowym talerzu, w tle bukiet kwiatów">
+            <span class="ig-hover" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ig-icon"/></svg></span>
+          </a></li>
+        </ul>
+        <p class="insta-actions">
+          <a class="btn btn-insta" href="https://www.instagram.com/pasadena_zoliborz/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ig-icon"/></svg>
+            Obserwuj na Instagramie
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. KONTAKT (układ inspirowany stopką polnapul.pl: nagłówek, 4 kolumny, szeroka mapa, logo) -->
+    <section class="section contact" id="kontakt" aria-labelledby="contact-title">
+      <div class="wrap">
+        <header class="section-head contact-head" id="rezerwacja">
+          <p class="eyebrow">Kontakt</p>
+          <h2 id="contact-title">Zajrzyj na Zajączka</h2>
+        </header>
+
+        <div class="contact-cols">
+          <div class="contact-col">
+            <h3>Rezerwacje</h3>
+            <!-- TODO: telefon i e-mail z restauracjapasadena.pl / Google Maps / Facebooka – potwierdzić.
+                 Jeśli lokal ma system rezerwacji online, podlinkować go tutaj. -->
+            <p><a class="phone" href="tel:+48530770007">530 770 007</a></p>
+            <p><a class="link" href="mailto:restauracjapasadena@gmail.com">restauracjapasadena@gmail.com</a></p>
+          </div>
+          <div class="contact-col">
+            <h3>Godziny otwarcia</h3>
+            <!-- TODO: godzina zamknięcia – źródła się różnią, patrz komentarz w <head> -->
+            <dl class="hours">
+              <div><dt>Poniedziałek</dt><dd>zamknięte</dd></div>
+              <div><dt>Wtorek – niedziela</dt><dd>od 12:00</dd></div>
+            </dl>
+          </div>
+          <div class="contact-col">
+            <h3>Adres</h3>
+            <address>
+              ul. Gen. Józefa Zajączka 9B<br>
+              01-518 Warszawa<br>
+              Żoliborz, przy Dworcu Gdańskim
+            </address>
+            <p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Restauracja+Pasadena+Zajaczka+9B+Warszawa" target="_blank" rel="noopener">Wyznacz trasę</a></p>
+          </div>
+          <div class="contact-col">
+            <h3>Obserwuj</h3>
+            <p class="social">
+              <a class="social-icon" href="https://www.facebook.com/PasadenaZoliborz" target="_blank" rel="noopener" aria-label="Facebook Pasadeny">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1 .9-1h2.3V2.2L14 2.2c-3.5 0-4.3 2.6-4.3 4.3v2H7.5V12h2.2v9.8H14V12h2.9l.4-3.5H14z" fill="currentColor"/></svg>
+              </a>
+              <a class="social-icon" href="https://www.instagram.com/pasadena_zoliborz/" target="_blank" rel="noopener" aria-label="Instagram Pasadeny">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ig-icon"/></svg>
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <div class="map">
+          <iframe title="Mapa Google: Restauracja Pasadena, ul. Zajączka 9B, Warszawa"
+                  src="https://www.google.com/maps?q=Restauracja+Pasadena,+Zaj%C4%85czka+9B,+01-518+Warszawa&amp;output=embed"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+
+        <div class="ornament ornament-sign" aria-hidden="true">
+          <span class="ornament-line"></span>
+          <svg viewBox="0 0 60 24"><use href="#leaf-mark"/></svg>
+          <span class="ornament-line"></span>
+        </div>
+        <div class="contact-sign">
+          <img src="img/logo-pasadena.svg" width="200" height="76" alt="Restauracja Pasadena">
+          <p>© <span data-year>2026</span> Restauracja Pasadena · Żoliborz, Warszawa</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="to-top" href="#top" aria-label="Wróć na górę strony">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

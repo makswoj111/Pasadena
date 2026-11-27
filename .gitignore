@@ -1,0 +1,24 @@
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Edytory
+.vscode/
+.idea/
+*.swp
+
+# Narzędzia lokalne
+.claude/
+node_modules/
+npm-debug.log*
+*.log
+
+# Sekrety i zmienne środowiskowe
+.env
+.env.*
+
+# Pliki tymczasowe / kopie
+*.tmp
+*.bak
+*.before-*
