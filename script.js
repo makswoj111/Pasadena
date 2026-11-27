@@ -40,8 +40,10 @@
       fit();
     };
 
-    prev.addEventListener("click", () => go(index - 1));
-    next.addEventListener("click", () => go(index + 1));
+    // po zmianie strony wróć do początku karty, jeśli jest nad ekranem (długie karty na telefonie)
+    const keepInView = () => { const top = book.getBoundingClientRect().top; if (top < 0) book.scrollIntoView({ block: "start" }); };
+    prev.addEventListener("click", () => { go(index - 1); keepInView(); });
+    next.addEventListener("click", () => { go(index + 1); keepInView(); });
     tabs.forEach((t) => t.addEventListener("click", () => go(cards.findIndex((c) => c.dataset.tab === t.dataset.goto))));
     book.addEventListener("keydown", (e) => {
       if (e.target.closest("input, textarea")) return;
